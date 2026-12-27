@@ -1,0 +1,5 @@
+data/raw/diabetic_data.csv
+data/processed/diabetic_cleaned.csv
+database/hospital.db
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
